@@ -18,6 +18,6 @@ Java · Spring Boot · Spring Data JPA · PostgreSQL · Docker · Git · TypeScr
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/estevam-carnecine-70a2b7383) · estvmc@gmail.com
+[LinkedIn](https://www.linkedin.com/in/estevam-carnecine-silva-70a2b7383/) · estvmc@gmail.com
 
 English (full professional proficiency, CELTA) · Portuguese (native)
