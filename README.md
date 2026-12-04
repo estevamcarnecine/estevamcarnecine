@@ -1,30 +1,23 @@
-<h1 align="center">Estevam Carnecine</h1>
+# Estevam Carnecine Silva
 
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&width=450&lines=Bem+vindo+ao+meu+Github!+%3A-%29" alt="Typing SVG" />
-  </a>
-</div>
+Backend developer (Java, Spring Boot) and former English teacher. I'm finishing a degree in Systems Analysis and Development at UNIP (December 2026), after 13 years teaching English and coordinating teachers.
 
----
+## What I'm building
 
-### 📖 Sobre
+**[Sebastian](https://github.com/estevamcarnecine/voice-agent-scheduling)**: a class-booking platform with an AI conversation partner for my English students. Spring Boot, PostgreSQL, JPA locking against double-booking. Gemini integration and voice practice are next.
 
-Em transição de carreira e estudante de Análise e Desenvolvimento de Sistemas (UNIP). Em busca de me aprofundar na área de tecnologia (estágio / júnior), combinando fluência em inglês, comunicação assertiva e foco no ecossistema Java para a construção de soluções eficientes e escaláveis.
+## Other work
 
----
+- **[Kurio](https://github.com/estevamcarnecine/nft-marketplace)**: NFT marketplace built from a 15-screen Figma file in a 24-hour challenge. React 19, TypeScript, 58 Playwright tests. [Live demo](https://nft-marketplace-pearl-eight.vercel.app)
+- **WhaleBuddy**: team project with 3 developers, daily meetings, pull request reviews and CI. I built Google login and the Discord integration. Next.js, tRPC, Drizzle.
+- **[Chess System](https://github.com/estevamcarnecine/chess-system-java)**: terminal chess in object-oriented Java, built while following Nelio Alves' Java course.
 
-### 💻 Stack & Tecnologias
+## Stack
 
-* **Linguagens & Backend:** Java, Spring Boot, TypeScript, Next.js
-* **Bancos de Dados:** PostgreSQL, MongoDB, MySQL
-* **DevOps & Ferramentas:** Docker, Git
+Java · Spring Boot · Spring Data JPA · PostgreSQL · Docker · Git · TypeScript · React
 
----
+## Contact
 
-### 📫 Contato
+[LinkedIn](https://www.linkedin.com/in/estevam-carnecine-70a2b7383) · estvmc@gmail.com
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/estevam-carnecine-silva-70a2b7383/">LinkedIn</a> • 
-  <a href="mailto:estvmc@gmail.com">Email</a>
-</p>
+English (full professional proficiency, CELTA) · Portuguese (native)
