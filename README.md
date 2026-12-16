@@ -1,6 +1,6 @@
 # Estevam Carnecine Silva
 
-Backend developer (Java, Spring Boot) and former English teacher. I'm finishing a degree in Systems Analysis and Development at UNIP (December 2026), after 13 years teaching English and coordinating teachers.
+Backend developer (Java, Spring Boot)
 
 ## What I'm building
 
@@ -16,4 +16,4 @@ Java · Spring Boot · Spring Data JPA · PostgreSQL · Docker · Git · TypeScr
 
 [LinkedIn](https://www.linkedin.com/in/estevam-carnecine-silva-70a2b7383/) · estvmc@gmail.com
 
-English (full professional proficiency, CELTA) · Portuguese (native)
+English (full professional proficiency) · Portuguese (native)
