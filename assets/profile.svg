@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1445" width="900" height="1445" role="img" aria-label="Estevam Carnecine Silva, full stack developer. Java, Spring Boot, PostgreSQL, Docker. Sorocaba, Brazil, open to remote and hybrid roles.">
+<defs>
+<style>text{fill:#fff}.s{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}.m{font-family:'JetBrains Mono','SF Mono',Consolas,Menlo,'Courier New',monospace}</style>
+<linearGradient id="fadeR" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000000" stop-opacity="1"/>
+<stop offset="0.5" stop-color="#000000" stop-opacity="0.9"/>
+<stop offset="0.74" stop-color="#000000" stop-opacity="0"/>
+</linearGradient>
+<pattern id="dots" x="6" y="6" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="14" cy="14" r="1" fill="#ffffff" fill-opacity="0.07"/>
+</pattern>
+<clipPath id="top"><rect width="900" height="300"/>
+</clipPath>
+</defs>
+<rect width="900" height="1445" rx="8" fill="#000000"/>
+<g clip-path="url(#top)"><rect width="900" height="300" fill="url(#dots)"/>
+<rect x="737" y="135" width="30" height="30" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="1"><animateTransform attributeName="transform" type="rotate" from="0 752 150" to="360 752 150" dur="38s" repeatCount="indefinite"/>
+</rect>
+<rect x="723.5" y="121.5" width="57" height="57" fill="none" stroke="#ffffff" stroke-opacity="0.743" stroke-width="1"><animateTransform attributeName="transform" type="rotate" from="9 752 150" to="-351 752 150" dur="45s" repeatCount="indefinite"/>
+</rect>
+<rect x="710" y="108" width="84" height="84" fill="none" stroke="#ffffff" stroke-opacity="0.636" stroke-width="1"><animateTransform attributeName="transform" type="rotate" from="18 752 150" to="378 752 150" dur="52s" repeatCount="indefinite"/>
+</rect>
+<rect x="696.5" y="94.5" width="111" height="111" fill="none" stroke="#ffffff" stroke-opacity="0.529" stroke-width="1"><animateTransform attributeName="transform" type="rotate" from="27 752 150" to="-333 752 150" dur="59s" repeatCount="indefinite"/>
+</rect>
+<rect x="683" y="81" width="138" height="138" fill="none" stroke="#ffffff" stroke-opacity="0.421" stroke-width="1"><animateTransform attributeName="transform" type="rotate" from="36 752 150" to="396 752 150" dur="66s" repeatCount="indefinite"/>
+</rect>
+<rect x="669.5" y="67.5" width="165" height="165" fill="none" stroke="#ffffff" stroke-opacity="0.314" stroke-width="1"><animateTransform attributeName="transform" type="rotate" from="45 752 150" to="-315 752 150" dur="73s" repeatCount="indefinite"/>
+</rect>
+<rect x="656" y="54" width="192" height="192" fill="none" stroke="#ffffff" stroke-opacity="0.207" stroke-width="1"><animateTransform attributeName="transform" type="rotate" from="54 752 150" to="414 752 150" dur="80s" repeatCount="indefinite"/>
+</rect>
+<rect x="642.5" y="40.5" width="219" height="219" fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"><animateTransform attributeName="transform" type="rotate" from="63 752 150" to="-297 752 150" dur="87s" repeatCount="indefinite"/>
+</rect>
+<rect x="748" y="146" width="8" height="8" fill="#ffffff"><animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite"/>
+</rect>
+<rect width="900" height="300" fill="url(#fadeR)"/>
+</g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.1s" fill="freeze"/>
+<text x="56" y="96" class="m" font-size="16" letter-spacing="1">// full stack developer</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.3s" fill="freeze"/>
+<text x="56" y="150" class="s" font-size="46" font-weight="600" letter-spacing="-0.5">Estevam Carnecine Silva</text>
+</g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.6s" fill="freeze"/>
+<text x="56" y="190" class="s" font-size="20">Java · Spring Boot · PostgreSQL · Docker</text>
+</g>
+<rect x="56" y="214" width="0" height="1" fill="#ffffff"><animate attributeName="width" from="0" to="64" dur="0.8s" begin="0.8s" fill="freeze"/>
+</rect>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="1.0s" fill="freeze"/>
+<text x="56" y="246" class="m" font-size="15">Sorocaba, Brazil · open to remote and hybrid roles</text>
+</g>
+<text x="56" y="364" class="m" font-size="14" letter-spacing="2">NOW</text>
+<text x="56" y="412" class="s" font-size="18">Building Sebastian, an AI-powered English speaking practice app with class booking.</text>
+<text x="56" y="442" class="s" font-size="18">Fixed the vulnerabilities Snyk found in its dependencies: 61 issues down to 7, no criticals.</text>
+<text x="56" y="472" class="s" font-size="18">Learning automated tests, CI with GitHub Actions, and AWS.</text>
+<text x="56" y="534" class="m" font-size="14" letter-spacing="2">PROJECTS</text>
+<text x="56" y="592" class="s" font-size="24" font-weight="600">Sebastian</text>
+<rect x="731.6" y="581" width="8" height="8" fill="none" stroke="#ffffff" stroke-width="1.4"><animateTransform attributeName="transform" type="rotate" from="0 735.6 585" to="360 735.6 585" dur="3s" repeatCount="indefinite"/>
+</rect>
+<text x="844" y="590" class="m" font-size="14" text-anchor="end">in progress</text>
+<text x="56" y="622" class="s" font-size="17">AI-powered English speaking practice with class booking.</text>
+<text x="56" y="647" class="s" font-size="17">A REST API with a lock against double bookings.</text>
+<text x="56" y="675" class="m" font-size="15">Java 25 · Spring Boot 4 · PostgreSQL · Docker</text>
+<text x="56" y="699" class="m" font-size="15">github.com/estevamcarnecine/voice-agent-scheduling</text>
+<text x="56" y="747" class="s" font-size="24" font-weight="600">Kurio</text>
+<rect x="790.4" y="736" width="8" height="8" fill="#ffffff"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/>
+</rect>
+<text x="844" y="745" class="m" font-size="14" text-anchor="end">live</text>
+<text x="56" y="777" class="s" font-size="17">NFT marketplace built from a Figma file in 24 hours, with 58 end-to-end tests.</text>
+<text x="56" y="802" class="s" font-size="17">Built with AI assistance.</text>
+<text x="56" y="830" class="m" font-size="15">React 19 · TypeScript · Vite · Playwright</text>
+<text x="56" y="854" class="m" font-size="15">nft-marketplace-pearl-eight.vercel.app</text>
+<text x="56" y="916" class="m" font-size="14" letter-spacing="2">STACK</text>
+<text x="56" y="964" class="m" font-size="15">backend</text>
+<text x="246" y="964" class="s" font-size="16">Java · Spring Boot · Spring Data JPA · Maven · REST APIs · PostgreSQL</text>
+<text x="56" y="994" class="m" font-size="15">devops and cloud</text>
+<text x="246" y="994" class="s" font-size="16">Docker · GitHub Actions · Snyk · Linux · Git · Oracle Cloud</text>
+<text x="56" y="1024" class="m" font-size="15">frontend</text>
+<text x="246" y="1024" class="s" font-size="16">TypeScript · React · Next.js · Vite · Playwright</text>
+<text x="56" y="1054" class="m" font-size="15">learning now</text>
+<text x="246" y="1054" class="s" font-size="16">AWS</text>
+<text x="56" y="1116" class="m" font-size="14" letter-spacing="2">EDUCATION</text>
+<text x="56" y="1164" class="s" font-size="17">Systems Analysis and Development, UNIP (finishing Dec 2026)</text>
+<text x="56" y="1191" class="s" font-size="17">CS50&#x27;s Introduction to Computer Science, Harvard</text>
+<text x="56" y="1218" class="s" font-size="17">Oracle Cloud Infrastructure Foundations Associate</text>
+<text x="56" y="1280" class="m" font-size="14" letter-spacing="2">CONTACT</text>
+<text x="56" y="1328" class="m" font-size="16">linkedin.com/in/estevam-carnecine-silva-70a2b7383</text>
+<text x="56" y="1355" class="m" font-size="16">estvmc@gmail.com</text>
+<text x="56" y="1389" class="s" font-size="17">English (fluent) · Portuguese (native)</text>
+</svg>
