@@ -5,6 +5,7 @@ Backend developer (Java, Spring Boot) and former English teacher. I'm finishing 
 ## What I'm building
 
 • Sebastian: Class booking and AI English practice for my students. Java, Spring Boot, PostgreSQL. Topics: java, spring-boot, postgresql, docker.
+
 • Kurio: NFT marketplace built from a Figma file in 24 hours. React 19, TypeScript, Playwright. Topics: react, typescript, playwright, vite.
 
 ## Stack
