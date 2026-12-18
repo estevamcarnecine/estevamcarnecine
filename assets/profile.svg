@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1445" width="900" height="1445" role="img" aria-label="Estevam Carnecine Silva, full stack developer. Java, Spring Boot, PostgreSQL, Docker. Sorocaba, Brazil, open to remote and hybrid roles.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1660" width="900" height="1660" role="img" aria-label="Estevam Carnecine Silva, full stack developer. Java, Spring Boot, PostgreSQL, Docker. Sorocaba, Brazil, open to remote and hybrid roles.">
 <defs>
 <style>text{fill:#fff}.s{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}.m{font-family:'JetBrains Mono','SF Mono',Consolas,Menlo,'Courier New',monospace}</style>
 <linearGradient id="fadeR" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000000" stop-opacity="1"/>
@@ -10,7 +10,7 @@
 <clipPath id="top"><rect width="900" height="300"/>
 </clipPath>
 </defs>
-<rect width="900" height="1445" rx="8" fill="#000000"/>
+<rect width="900" height="1660" rx="8" fill="#000000"/>
 <g clip-path="url(#top)"><rect width="900" height="300" fill="url(#dots)"/>
 <rect x="737" y="135" width="30" height="30" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="1"><animateTransform attributeName="transform" type="rotate" from="0 752 150" to="360 752 150" dur="38s" repeatCount="indefinite"/>
 </rect>
@@ -48,40 +48,51 @@
 </g>
 <text x="56" y="364" class="m" font-size="14" letter-spacing="2">NOW</text>
 <text x="56" y="412" class="s" font-size="18">Building Sebastian, an AI-powered English speaking practice app with class booking.</text>
-<text x="56" y="442" class="s" font-size="18">Fixed the vulnerabilities Snyk found in its dependencies: 61 issues down to 7, no criticals.</text>
-<text x="56" y="472" class="s" font-size="18">Learning automated tests, CI with GitHub Actions, and AWS.</text>
-<text x="56" y="534" class="m" font-size="14" letter-spacing="2">PROJECTS</text>
-<text x="56" y="592" class="s" font-size="24" font-weight="600">Sebastian</text>
-<rect x="731.6" y="581" width="8" height="8" fill="none" stroke="#ffffff" stroke-width="1.4"><animateTransform attributeName="transform" type="rotate" from="0 735.6 585" to="360 735.6 585" dur="3s" repeatCount="indefinite"/>
+<text x="56" y="442" class="s" font-size="18">Building Ternissa, a small multiplayer tile-based RPG in TypeScript.</text>
+<text x="56" y="472" class="s" font-size="18">Fixed the vulnerabilities Snyk found in Sebastian: 61 issues down to 7, no criticals.</text>
+<text x="56" y="502" class="s" font-size="18">Learning automated tests, CI with GitHub Actions, and AWS.</text>
+<text x="56" y="564" class="m" font-size="14" letter-spacing="2">PROJECTS</text>
+<text x="56" y="622" class="s" font-size="24" font-weight="600">Sebastian</text>
+<rect x="731.6" y="611" width="8" height="8" fill="none" stroke="#ffffff" stroke-width="1.4"><animateTransform attributeName="transform" type="rotate" from="0 735.6 615" to="360 735.6 615" dur="3s" repeatCount="indefinite"/>
 </rect>
-<text x="844" y="590" class="m" font-size="14" text-anchor="end">in progress</text>
-<text x="56" y="622" class="s" font-size="17">AI-powered English speaking practice with class booking.</text>
-<text x="56" y="647" class="s" font-size="17">A REST API with a lock against double bookings.</text>
-<text x="56" y="675" class="m" font-size="15">Java 25 · Spring Boot 4 · PostgreSQL · Docker</text>
-<text x="56" y="699" class="m" font-size="15">github.com/estevamcarnecine/voice-agent-scheduling</text>
-<text x="56" y="747" class="s" font-size="24" font-weight="600">Kurio</text>
-<rect x="790.4" y="736" width="8" height="8" fill="#ffffff"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/>
+<text x="844" y="620" class="m" font-size="14" text-anchor="end">in progress</text>
+<text x="56" y="652" class="s" font-size="17">AI-powered English speaking practice with class booking.</text>
+<text x="56" y="677" class="s" font-size="17">A REST API with a lock against double bookings.</text>
+<text x="56" y="705" class="m" font-size="15">Java 25 · Spring Boot 4 · PostgreSQL · Docker</text>
+<text x="56" y="729" class="m" font-size="15">github.com/estevamcarnecine/voice-agent-scheduling</text>
+<text x="56" y="777" class="s" font-size="24" font-weight="600">Ternissa</text>
+<rect x="731.6" y="766" width="8" height="8" fill="none" stroke="#ffffff" stroke-width="1.4"><animateTransform attributeName="transform" type="rotate" from="0 735.6 770" to="360 735.6 770" dur="3s" repeatCount="indefinite"/>
 </rect>
-<text x="844" y="745" class="m" font-size="14" text-anchor="end">live</text>
-<text x="56" y="777" class="s" font-size="17">NFT marketplace built from a Figma file in 24 hours, with 58 end-to-end tests.</text>
-<text x="56" y="802" class="s" font-size="17">Built with AI assistance.</text>
-<text x="56" y="830" class="m" font-size="15">React 19 · TypeScript · Vite · Playwright</text>
-<text x="56" y="854" class="m" font-size="15">nft-marketplace-pearl-eight.vercel.app</text>
-<text x="56" y="916" class="m" font-size="14" letter-spacing="2">STACK</text>
-<text x="56" y="964" class="m" font-size="15">backend</text>
-<text x="246" y="964" class="s" font-size="16">Java · Spring Boot · Spring Data JPA · Maven · REST APIs · PostgreSQL</text>
-<text x="56" y="994" class="m" font-size="15">devops and cloud</text>
-<text x="246" y="994" class="s" font-size="16">Docker · GitHub Actions · Snyk · Linux · Git · Oracle Cloud</text>
-<text x="56" y="1024" class="m" font-size="15">frontend</text>
-<text x="246" y="1024" class="s" font-size="16">TypeScript · React · Next.js · Vite · Playwright</text>
-<text x="56" y="1054" class="m" font-size="15">learning now</text>
-<text x="246" y="1054" class="s" font-size="16">AWS</text>
-<text x="56" y="1116" class="m" font-size="14" letter-spacing="2">EDUCATION</text>
-<text x="56" y="1164" class="s" font-size="17">Systems Analysis and Development, UNIP (finishing Dec 2026)</text>
-<text x="56" y="1191" class="s" font-size="17">CS50&#x27;s Introduction to Computer Science, Harvard</text>
-<text x="56" y="1218" class="s" font-size="17">Oracle Cloud Infrastructure Foundations Associate</text>
-<text x="56" y="1280" class="m" font-size="14" letter-spacing="2">CONTACT</text>
-<text x="56" y="1328" class="m" font-size="16">linkedin.com/in/estevam-carnecine-silva-70a2b7383</text>
-<text x="56" y="1355" class="m" font-size="16">estvmc@gmail.com</text>
-<text x="56" y="1389" class="s" font-size="17">English (fluent) · Portuguese (native)</text>
+<text x="844" y="775" class="m" font-size="14" text-anchor="end">in progress</text>
+<text x="56" y="807" class="s" font-size="17">A small multiplayer tile-based RPG with original art and maps. The server</text>
+<text x="56" y="832" class="s" font-size="17">decides every move in real time. Built with AI assistance.</text>
+<text x="56" y="860" class="m" font-size="15">TypeScript · Node.js · Socket.IO · Vite · Vitest</text>
+<text x="56" y="884" class="m" font-size="15">github.com/estevamcarnecine/ternissa</text>
+<text x="56" y="932" class="s" font-size="24" font-weight="600">Kurio</text>
+<rect x="790.4" y="921" width="8" height="8" fill="#ffffff"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/>
+</rect>
+<text x="844" y="930" class="m" font-size="14" text-anchor="end">live</text>
+<text x="56" y="962" class="s" font-size="17">NFT marketplace built from a Figma file in 24 hours, with 58 end-to-end tests.</text>
+<text x="56" y="987" class="s" font-size="17">Built with AI assistance.</text>
+<text x="56" y="1015" class="m" font-size="15">React 19 · TypeScript · Vite · Playwright</text>
+<text x="56" y="1039" class="m" font-size="15">nft-marketplace-pearl-eight.vercel.app</text>
+<text x="56" y="1101" class="m" font-size="14" letter-spacing="2">STACK</text>
+<text x="56" y="1149" class="m" font-size="15">backend</text>
+<text x="246" y="1149" class="s" font-size="16">Java · Spring Boot · Spring Data JPA · Maven · REST APIs · PostgreSQL</text>
+<text x="56" y="1179" class="m" font-size="15">realtime and tests</text>
+<text x="246" y="1179" class="s" font-size="16">Node.js · Socket.IO · Vitest · JUnit · MockMvc</text>
+<text x="56" y="1209" class="m" font-size="15">devops and cloud</text>
+<text x="246" y="1209" class="s" font-size="16">Docker · GitHub Actions · Snyk · Linux · Git · Oracle Cloud</text>
+<text x="56" y="1239" class="m" font-size="15">frontend</text>
+<text x="246" y="1239" class="s" font-size="16">TypeScript · React · Next.js · Vite · Playwright</text>
+<text x="56" y="1269" class="m" font-size="15">learning now</text>
+<text x="246" y="1269" class="s" font-size="16">AWS</text>
+<text x="56" y="1331" class="m" font-size="14" letter-spacing="2">EDUCATION</text>
+<text x="56" y="1379" class="s" font-size="17">Systems Analysis and Development, UNIP (finishing Dec 2026)</text>
+<text x="56" y="1406" class="s" font-size="17">CS50&#x27;s Introduction to Computer Science, Harvard</text>
+<text x="56" y="1433" class="s" font-size="17">Oracle Cloud Infrastructure Foundations Associate</text>
+<text x="56" y="1495" class="m" font-size="14" letter-spacing="2">CONTACT</text>
+<text x="56" y="1543" class="m" font-size="16">linkedin.com/in/estevam-carnecine-silva-70a2b7383</text>
+<text x="56" y="1570" class="m" font-size="16">estvmc@gmail.com</text>
+<text x="56" y="1604" class="s" font-size="17">English (fluent) · Portuguese (native)</text>
 </svg>
